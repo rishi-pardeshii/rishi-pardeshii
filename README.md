@@ -1,16 +1,115 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**rishi-pardeshii/rishi-pardeshii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · rishi-pardeshii</sub></p>
+<h1>Rishi Pardeshi</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>20 years old. I have 3+ years of experience in web development. So far, I haven't been part of any major initiative, but I'm eager to take up a project.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in India</sub></p>
+<p><a href="https://github.com/rishi-pardeshii">GitHub</a> &nbsp;·&nbsp; <a href="https://rishipardeshi.netlify.app/">Website</a> &nbsp;·&nbsp; <a href="https://x.com/Rishi_20112005">X</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/112169204?u=77d3df8bd2ab13ad0a3a13c3f0b77a735124b2de&amp;v=4" width="180" alt="Rishi Pardeshi GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-Here are some ideas to get you started:
+<h2>What teams can evaluate quickly</h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · Jupyter Notebook · TypeScript</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>26 repositories · 17 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>45 contributions · 15 active days</p></td>
+</tr>
+</table>
+
+<p><sub>20 years old. I have 3+ years of experience in web development. So far, I haven't been part of any major initiative, but I'm eager to take up a project.</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>26</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>17</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>45</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>2</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=rishi-pardeshii"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=rishi-pardeshii&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F112169204%3Fu%3D77d3df8bd2ab13ad0a3a13c3f0b77a735124b2de%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=rishi-pardeshii&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F112169204%3Fu%3D77d3df8bd2ab13ad0a3a13c3f0b77a735124b2de%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Rishi Pardeshi GitHub proof metrics" />
+</picture></a>
+</p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=rishi-pardeshii&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F112169204%3Fu%3D77d3df8bd2ab13ad0a3a13c3f0b77a735124b2de%26v%3D4&repos=rishi-pardeshii%2Fauthentication-demo%2Crishi-pardeshii%2F5g-Auto-Resume-Pause%2Crishi-pardeshii%2Fchess-analysis%2Crishi-pardeshii%2Fcondition-monitoring-of-hydraulic-system&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=rishi-pardeshii&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F112169204%3Fu%3D77d3df8bd2ab13ad0a3a13c3f0b77a735124b2de%26v%3D4&repos=rishi-pardeshii%2Fauthentication-demo%2Crishi-pardeshii%2F5g-Auto-Resume-Pause%2Crishi-pardeshii%2Fchess-analysis%2Crishi-pardeshii%2Fcondition-monitoring-of-hydraulic-system&v=recruiter-projects-1&mode=dark" width="100%" alt="Rishi Pardeshi selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/rishi-pardeshii/authentication-demo">authentication-demo</a></h3>
+<p>A selected public project.</p>
+<p><sub>TypeScript · ⭐ 17 · 🍴 1</sub></p>
+<p><a href="https://github.com/rishi-pardeshii/authentication-demo">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/rishi-pardeshii/5g-Auto-Resume-Pause">5g-Auto-Resume-Pause</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/rishi-pardeshii/chess-analysis">chess-analysis</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/rishi-pardeshii/condition-monitoring-of-hydraulic-system">condition-monitoring-of-hydraulic-system</a></h3><p>A selected public project.</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=rishi-pardeshii&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F112169204%3Fu%3D77d3df8bd2ab13ad0a3a13c3f0b77a735124b2de%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=rishi-pardeshii&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F112169204%3Fu%3D77d3df8bd2ab13ad0a3a13c3f0b77a735124b2de%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Rishi Pardeshi technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>41% of public code</sub></td>
+<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>30% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>26% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>2% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>1% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=rishi-pardeshii&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F112169204%3Fu%3D77d3df8bd2ab13ad0a3a13c3f0b77a735124b2de%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=rishi-pardeshii&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F112169204%3Fu%3D77d3df8bd2ab13ad0a3a13c3f0b77a735124b2de%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Rishi Pardeshi contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/rishi-pardeshii">GitHub</a><br /><a href="https://rishipardeshi.netlify.app/">Website</a><br /><a href="https://x.com/Rishi_20112005">X</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Rishi Pardeshi · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=rishi-pardeshii">GitSkins</a></sub></p>
